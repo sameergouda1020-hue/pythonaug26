@@ -1,0 +1,28 @@
+
+{% extends 'blog/base.html' %}
+
+{% block content %}
+
+<h1>{{ blog.title }}</h1>
+
+<img src="{{ blog.image }}"
+     alt="{{ blog.title }}"
+     class="detail-image">
+
+<p><b>Author:</b> {{ blog.author }}</p>
+
+<p><b>Category:</b> {{ blog.category }}</p>
+
+<p><b>Date:</b> {{ blog.date }}</p>
+
+<hr>
+
+<h2>Blog Content</h2>
+
+<p>{{ blog.content }}</p>
+
+<a href="{% url 'blog_list' %}" class="btn">
+    Back to Blogs
+</a>
+
+{% endblock %}
